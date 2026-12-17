@@ -1,0 +1,7 @@
+# dane prywatne i potwierdzenia nigdy w repozytorium
+**/rezerwacje/
+*.pdf
+*.eml
+.env
+.DS_Store
+__pycache__/
