@@ -110,6 +110,21 @@ zanotować (numer aktu, numer zdjęcia, sygnatura). Wynik wpisz po jego odpowied
 - W zaborze rosyjskim w latach ok. 1868–1917 akta pisano po rosyjsku, z datami w dwóch kalendarzach: zapisuj obie.
 - Te zasady to kontekst. Dla konkretnej miejscowości sprawdź stan faktyczny i zapisz go w pliku miejsca ze źródłem.
 
+Darmowy poradnik po polskich aktach i archiwach, z którego warto korzystać razem z tym skillem
+([przodkowie.info.pl](https://przodkowie.info.pl/), po polsku, bez konta):
+
+| Potrzeba | Strona |
+|---|---|
+| pierwsze kroki | [Od czego zacząć](https://przodkowie.info.pl/poradnik/od-czego-zaczac) |
+| w jakim zaborze i języku są akta miejscowości | [narzędzie „Zabór”](https://przodkowie.info.pl/narzedzia/zabor) |
+| gdzie dziś leży akt | [narzędzie „Gdzie są akta”](https://przodkowie.info.pl/narzedzia/gdzie-sa-akta) |
+| indeksy i skany w internecie | [Geneteka](https://przodkowie.info.pl/poradnik/geneteka), [Skany ksiąg](https://przodkowie.info.pl/poradnik/skany-ksiag-w-internecie) |
+| czytanie aktu | [po łacinie](https://przodkowie.info.pl/poradnik/akt-po-lacinie), [po rosyjsku](https://przodkowie.info.pl/poradnik/akt-po-rosyjsku), [po niemiecku](https://przodkowie.info.pl/poradnik/akt-po-niemiecku), [słowniczki](https://przodkowie.info.pl/slowniczki) |
+| odpis z urzędu, skan z archiwum, list do parafii | [odpis aktu](https://przodkowie.info.pl/poradnik/odpis-aktu-z-usc), [skan z archiwum](https://przodkowie.info.pl/poradnik/skan-aktu-z-archiwum), [list do parafii](https://przodkowie.info.pl/poradnik/list-do-parafii) |
+| lista archiwów państwowych | [Archiwa](https://przodkowie.info.pl/archiwa) |
+
+Poradnik mówi, gdzie i jak szukać; fakty o rodzinie nadal muszą pochodzić z odczytanych źródeł.
+
 ### Warianty pisowni
 
 Szukaj zawsze w kilku zapisach i zapisuj, których użyto: formy żeńskie i odojcowskie nazwisk (-ska, -owa, -ówna),
