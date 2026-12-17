@@ -9,6 +9,7 @@ w swoim katalogu. Po polsku.
 | [seo-i-asystenci-ai](seo-i-asystenci-ai/SKILL.md) | SEO przy każdej zmianie i widoczność w asystentach AI: lista kontrolna strony, `llms.txt`, `robots.txt` i roboty AI, mapa strony, IndexNow, Search Console, strony z danymi „na dziś”, pomiar bez oszukiwania się. |
 | [statystyki-bez-sledzenia](statystyki-bez-sledzenia/SKILL.md) | Odwiedziny bez ciasteczek, adresów IP i zewnętrznej analityki: licznik sum dziennych, log serwera bez IP (Apache, nginx), własne testy, ludzie a roboty, polityka prywatności zgodna z tym, co robi serwer. |
 | [badania-genealogiczne](badania-genealogiczne/SKILL.md) | Badania genealogiczne rodziny w repozytorium plików, w którym każdy fakt ma źródło: zakłada strukturę z szablonami (`scripts/zaloz.py`), prowadzi sesję, zapisuje wyniki negatywne i sprzeczności, pilnuje, żeby model nie zmyślał przodków, sprawdza spójność (`sprawdz.py`). Nie tylko dla programistów. |
+| [przeglad-dostepnosci](przeglad-dostepnosci/SKILL.md) | Przegląd dostępności gotowej strony według WCAG 2.2 AA: skrypt (`scripts/przeglad.js`: axe-core, 320 px, cele dotyku, klawiatura, ograniczony ruch), lista przeglądu ręcznego, odsiewanie fałszywych alarmów, raport dla właściciela z poprawkami według wagi. |
 
 ## Instalacja
 
