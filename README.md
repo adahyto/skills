@@ -6,6 +6,8 @@ w swoim katalogu. Po polsku.
 | Skill | Do czego |
 |---|---|
 | [ui-design-frontend](ui-design-frontend/SKILL.md) | Projektowanie i budowa interfejsu: kierunek wizualny i makieta przed kodem, tokeny CSS, typografia, układ od 320 px, stany komponentów, WCAG 2.2 AA, CSP, hydratacja w frameworkach SSR, testy i lista kontrolna przed PR. |
+| [seo-i-asystenci-ai](seo-i-asystenci-ai/SKILL.md) | SEO przy każdej zmianie i widoczność w asystentach AI: lista kontrolna strony, `llms.txt`, `robots.txt` i roboty AI, mapa strony, IndexNow, Search Console, strony z danymi „na dziś”, pomiar bez oszukiwania się. |
+| [statystyki-bez-sledzenia](statystyki-bez-sledzenia/SKILL.md) | Odwiedziny bez ciasteczek, adresów IP i zewnętrznej analityki: licznik sum dziennych, log serwera bez IP (Apache, nginx), własne testy, ludzie a roboty, polityka prywatności zgodna z tym, co robi serwer. |
 
 ## Instalacja
 
@@ -14,7 +16,7 @@ Claude Code, dla wszystkich projektów:
 ```sh
 git clone https://github.com/adahyto/skills.git
 mkdir -p ~/.claude/skills
-cp -r skills/ui-design-frontend ~/.claude/skills/
+cp -r skills/ui-design-frontend ~/.claude/skills/   # albo inny katalog skilla
 ```
 
 Dla jednego projektu skopiuj katalog skilla do `.claude/skills/` w repozytorium. W claude.ai skill dodaje się
