@@ -8,6 +8,7 @@ w swoim katalogu. Po polsku.
 | [ui-design-frontend](ui-design-frontend/SKILL.md) | Projektowanie i budowa interfejsu: kierunek wizualny i makieta przed kodem, tokeny CSS, typografia, układ od 320 px, stany komponentów, WCAG 2.2 AA, CSP, hydratacja w frameworkach SSR, testy i lista kontrolna przed PR. |
 | [seo-i-asystenci-ai](seo-i-asystenci-ai/SKILL.md) | SEO przy każdej zmianie i widoczność w asystentach AI: lista kontrolna strony, `llms.txt`, `robots.txt` i roboty AI, mapa strony, IndexNow, Search Console, strony z danymi „na dziś”, pomiar bez oszukiwania się. |
 | [statystyki-bez-sledzenia](statystyki-bez-sledzenia/SKILL.md) | Odwiedziny bez ciasteczek, adresów IP i zewnętrznej analityki: licznik sum dziennych, log serwera bez IP (Apache, nginx), własne testy, ludzie a roboty, polityka prywatności zgodna z tym, co robi serwer. |
+| [badania-genealogiczne](badania-genealogiczne/SKILL.md) | Badania genealogiczne rodziny w repozytorium plików, w którym każdy fakt ma źródło: zakłada strukturę z szablonami (`scripts/zaloz.py`), prowadzi sesję, zapisuje wyniki negatywne i sprzeczności, pilnuje, żeby model nie zmyślał przodków, sprawdza spójność (`sprawdz.py`). Nie tylko dla programistów. |
 
 ## Instalacja
 
