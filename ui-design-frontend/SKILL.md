@@ -190,6 +190,10 @@ Strona działa od 320 px szerokości bez przewijania w bok. Telefon jest pierwsz
 - Nowa karta przeglądarki tylko dla linków zewnętrznych.
 - Formularze: etykieta zawsze widoczna (placeholder nie jest etykietą), wzór formatu i błąd przy polu.
 - Datę znaną z pamięci (urodzenia) zbieraj trzema polami; kalendarz jest dla dat wybieranych.
+- Lista wyboru (`<select>`) z ramką i paddingiem: własna strzałka (`appearance: none` + SVG w tle, odstęp od prawej
+  krawędzi jak tekstu od lewej, `padding-right` na strzałkę). Natywna w Safari dotyka ramki mimo paddingu. W
+  `forced-colors: active` przywróć `appearance: auto`, bo obraz tła znika. Długie opcje na telefonie ucinają się:
+  krótkie etykiety opcji, objaśnienie pod polem.
 - Zanim dodasz zapamiętywanie ustawienia, sprawdź, czy funkcja może działać bez niego.
 - Efekty uboczne (dźwięk, przewijanie, wysyłka) po kliknięciu, Enter albo spacji. Strzałki w grupie radio zmieniają
   zaznaczenie i nie mogą niczego odpalać.
@@ -350,6 +354,7 @@ wszystkie commity.
 | axe zielony, tekst nieczytelny | tekst na rastrze albo zdjęciu | kontrast ręcznie |
 | Efekt „zniknął” | stan nie pojawia się bez danych | obejrzyj stan w trybie demo |
 | Dźwięk przy strzałkach | efekt pod zmianą radia | efekty po kliknięciu, Enter, spacji |
+| Strzałka listy wyboru przy samej ramce | natywna strzałka `<select>` ignoruje padding (Safari) | własna strzałka z odstępem, zrzut z Safari/WebKit |
 | Lint „przeszedł”, commit z błędem | patrzono na tekst, nie kod wyjścia | `lint && commit` |
 | Wdrożone inaczej niż projekt | duży PR bez zrzutu obok makiety | małe PR, zrzut w każdym |
 
