@@ -172,7 +172,7 @@ pierwszy Tab na „Przejdź do treści”. Wtedy poprawka nie wróci przy nastę
 
 - [ ] Zakres zapisany: adresy, data, wersja strony, czego nie objęto
 - [ ] Skrypt uruchomiony; każde zgłoszenie obejrzane, fałszywe alarmy odsiane
-- [ ] Klawiatura: cała główna ścieżka przejdzona
+- [ ] Klawiatura: cała główna ścieżka sprawdzona
 - [ ] Czytnik ekranu albo drzewo dostępności; zapisane, którym narzędziem
 - [ ] 200% i 320 px; każdy motyw
 - [ ] Formularze: etykiety, błędy, bez wysyłania bez zgody
